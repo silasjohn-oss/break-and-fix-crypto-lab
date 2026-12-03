@@ -1,0 +1,35 @@
+{
+  "padding_oracle": {
+    "plaintext_bytes": 52,
+    "blocks_decrypted": 4,
+    "oracle_queries": 8605,
+    "avg_queries_per_byte": 134.45,
+    "attack_succeeded_vulnerable": true,
+    "fixed_aead_rejected_tampering": true
+  },
+  "cbc_bitflipping": {
+    "attack_succeeded_vulnerable": true,
+    "fixed_aead_rejected_tampering": true
+  },
+  "hash_length_extension": {
+    "attack_succeeded_vulnerable": true,
+    "fixed_hmac_rejected": true
+  },
+  "nonce_reuse": {
+    "ctr_recovered_exact": true,
+    "gcm_forbidden_attack_forged_exact": true,
+    "recovered_h_hex": "0x2ca4b52a99232b2514d93c71fb7f3f87",
+    "fixed_unique_nonces_distinct": true
+  },
+  "timing_side_channel": {
+    "token_bytes": 64,
+    "naive_min_mean_ns": 522.5,
+    "naive_max_mean_ns": 3121.32,
+    "naive_welch_t": 858.992,
+    "naive_p_value": 0.0,
+    "constant_min_mean_ns": 288.95,
+    "constant_max_mean_ns": 285.79,
+    "constant_welch_t": -1.472,
+    "constant_p_value": 0.14114314731039268
+  }
+}

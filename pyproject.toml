@@ -1,0 +1,21 @@
+[project]
+name = "break-and-fix-crypto-lab"
+version = "0.1.0"
+description = "Educational break-and-fix cryptography lab: padding oracle, CBC bit-flipping, hash length extension, CTR/GCM nonce reuse, and timing side-channel measurements."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "cryptography>=42.0.0",
+    "matplotlib>=3.8.0",
+    "numpy>=1.26.0",
+    "scipy>=1.11.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
